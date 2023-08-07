@@ -75,4 +75,23 @@
 - This ensures that if I decide a product should no longer be available for sale, I can easily take it off the platform.
 
 
+## Viewing Cart
+
+**As a logged-in user:**
+- I want to be able to view all the products I've added to my cart.
+
+**When I'm on the `/cart` page:**
+- I can see a list of products I've added, their quantities, and the total price.
+- This allows me to review my potential purchases before checking out.
+
+---
+
+## Editing Products in Cart
+
+**As a logged-in user:**
+- I want to be able to modify the quantity or remove products from my cart.
+
+**When I'm on the `/cart` page:**
+- I can adjust the quantity of a product or click "Remove" to delete a product from my cart.
+- This ensures I have full control over the items I wish to purchase and can make adjustments as needed.
 
