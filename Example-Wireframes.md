@@ -6,3 +6,6 @@
 
 # Login Page
 ![login](https://github.com/jmurphy1196/Pangaea-prime/assets/65454757/562d56de-738b-4d47-848c-9c68fbb30ee8)
+
+# Signup Page
+![signup](https://github.com/jmurphy1196/Pangaea-prime/assets/65454757/bda5be86-ee43-4115-b76e-94df3061d29b)
